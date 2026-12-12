@@ -1,0 +1,4 @@
+CREATE TABLE foto_dados (
+  id INTEGER PRIMARY KEY,
+  dados BLOB NOT NULL
+);

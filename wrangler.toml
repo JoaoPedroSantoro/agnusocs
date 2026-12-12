@@ -1,0 +1,30 @@
+name = "agnusocs"
+main = "src/worker.js"
+compatibility_date = "2025-01-15"
+
+[assets]
+directory = "./web"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "registro-notas"
+database_id = "3ed15ccc-ce72-4eb2-8220-f755ad674889"
+migrations_dir = "migrations"
+
+[[d1_databases]]
+binding = "FOTOS"
+database_name = "registro-notas-fotos"
+database_id = "be0561a6-18b7-4a73-bc7b-6e3449b24d4f"
+migrations_dir = "migrations-fotos"
+
+[ai]
+binding = "AI"
+
+[vars]
+LIMITE_LEITURAS_DIA = "150"
+
+# Limpeza única dos testes: 10/12/2026 06:00 UTC (03:00 Brasília). Remover depois.
+[triggers]
+crons = ["0 6 10 12 *"]

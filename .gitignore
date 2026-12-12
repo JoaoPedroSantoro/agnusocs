@@ -1,0 +1,4 @@
+.dev.vars
+.wrangler/
+.codigo-admin.txt
+node_modules/
